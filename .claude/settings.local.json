@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git remote *)",
+      "Bash(git init *)",
+      "Bash(git fetch *)",
+      "Bash(git config *)",
+      "Bash(curl -I https://github.com)",
+      "Bash(git *)",
+      "Bash(env)",
+      "Bash(gh auth *)",
+      "Bash(winget install *)",
+      "Bash(cmd.exe *)",
+      "Bash(where gh *)",
+      "Bash(powershell.exe *)",
+      "Bash(curl *)",
+      "Bash(rm -f /tmp/gh.msi)",
+      "Bash(unzip -o /tmp/gh.zip -d /tmp/gh_extract)",
+      "Bash(/tmp/gh_extract/bin/gh auth *)"
+    ]
+  }
+}
